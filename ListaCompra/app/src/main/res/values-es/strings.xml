@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">ListaCompra</string>
+    <string name="titulo">🛒 Mi lista de la compra</string>
+    <string name="hint_nombre">Nombre del artículo</string>
+    <string name="hint_cantidad">Cantidad</string>
+    <string name="btn_agregar">Añadir</string>
+    <string name="btn_eliminar">Eliminar</string>
+    <string name="menu_anadir">Añadir</string>
+    <string name="menu_eliminar">Eliminar</string>
+    <string name="cantidad_formato">Cantidad: %1$s</string>
+    <string name="falta_cantidad">Escribe la cantidad</string>
+    <string-array name="articulos">
+        <item>Manzanas</item>
+        <item>Plátanos</item>
+        <item>Naranjas</item>
+        <item>Pan</item>
+        <item>Leche</item>
+    </string-array>
+</resources>
